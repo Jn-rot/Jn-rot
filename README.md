@@ -1,107 +1,67 @@
 <p align="center">
-  <img src="banner.svg" alt="banner" width="100%" style="border-radius:14px;border:1px solid #2a2a2a" />
+  <img src="assets/avatar.png" alt="Jannel" width="120" />
+</p>
+
+<h1 align="center">Jannel</h1>
+
+<p align="center">
+  Aprendiendo desarrollo de software.<br>
+  Construyo proyectos pequeños para entender cómo funcionan las cosas.
 </p>
 
 <p align="center">
-  <img src="assets/particles-3d.webp?v=jnrot" alt="partículas 3D" width="100%" style="border-radius:14px;border:1px solid #2a2a2a" />
+  <a href="https://github.com/Jn-rot"><img src="https://img.shields.io/badge/GitHub-Jn--rot-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/Jn-rot?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-Ver%20proyectos-2f81f7?style=flat-square&logo=github&logoColor=white" alt="Repositorios" /></a>
 </p>
 
-<br>
-
 ---
 
-## ▸ stack
+## Ahora
 
-<table border="0" cellpadding="0" cellspacing="0" style="border:none;background-color:transparent">
-  <tr>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>lenguajes</b><br>
-      <a href="https://www.typescriptlang.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/typescript" alt="TypeScript" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://www.python.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/python" alt="Python" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://isocpp.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/cplusplus" alt="C++" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>frontend</b><br>
-      <a href="https://react.dev" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/react" alt="React" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://nextjs.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/nextdotjs" alt="Next.js" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://tailwindcss.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/html5" alt="HTML5" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/css" alt="CSS3" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>backend</b><br>
-      <a href="https://nodejs.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://nestjs.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/nestjs" alt="NestJS" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://expressjs.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/express" alt="Express" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://www.prisma.io" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/prisma" alt="Prisma" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://socket.io" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/socketdotio" alt="Socket.io" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>datos</b><br>
-      <a href="https://www.postgresql.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/postgresql" alt="PostgreSQL" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://www.sqlite.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/sqlite" alt="SQLite" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://turso.tech" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/turso" alt="Turso" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>herramientas</b><br>
-      <a href="https://git-scm.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/git" alt="Git" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://github.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/github" alt="GitHub" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://www.npmjs.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/npm" alt="npm" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://eslint.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/eslint" alt="ESLint" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://www.docker.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/docker" alt="Docker" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>testing</b><br>
-      <a href="https://playwright.dev" target="_blank" style="text-decoration:none"><img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>ci/cd</b><br>
-      <a href="https://github.com/features/actions" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/githubactions" alt="GitHub Actions" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>deployment</b><br>
-      <a href="https://vercel.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/vercel" alt="Vercel" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://www.netlify.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/netlify" alt="Netlify" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>escritorio & móvil</b><br>
-      <a href="https://www.electronjs.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/electron" alt="Electron" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://capacitorjs.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/capacitor" alt="Capacitor" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://nwjs.io" target="_blank" style="text-decoration:none"><img src="https://img.shields.io/badge/NW.js-0E8A16?style=for-the-badge&logo=nw.js&logoColor=white" alt="NW.js" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>juegos & 3d</b><br>
-      <a href="https://godotengine.org/es/" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/godotengine" alt="Godot" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://threejs.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/threedotjs" alt="Three.js" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://gsap.com" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/gsap" alt="GSAP" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>iot</b><br>
-      <a href="https://www.arduino.cc" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/arduino" alt="Arduino" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://platformio.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/platformio" alt="PlatformIO" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-    <td style="border:none;background-color:transparent;vertical-align:top">
-      <b>python & data</b><br>
-      <a href="https://streamlit.io" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-      <a href="https://pandas.pydata.org" target="_blank" style="text-decoration:none"><img src="https://cdn.simpleicons.org/pandas" alt="pandas" width="30" height="30" style="background-color:#0d0d0d;border-radius:6px;padding:6px;box-shadow:0 0 12px rgba(156,163,175,0.25)" /></a>
-    </td>
-  </tr>
-</table>
+- Aprendiendo **TypeScript, React y Node.js**.
+- Construyendo **Explo**, un mundo 3D en el navegador.
+- Practicando bases de datos con **SQLite** y **PostgreSQL**.
 
-<br>
+## Sobre mí
 
----
+Me interesan las aplicaciones web, de escritorio e interactivas. Aprendo construyendo proyectos completos, desde la interfaz hasta la API y la base de datos.
 
-## ▸ vitrina
+- **Desarrollo web:** aplicaciones con TypeScript, React y Next.js; APIs y servicios con Node.js, NestJS, Express y Prisma.
+- **Datos:** modelado y consultas sobre PostgreSQL, SQLite y Turso.
+- **Calidad:** pruebas end-to-end con Playwright, análisis estático con ESLint e integración continua con GitHub Actions.
+- **Intereses:** arquitectura de software, herramientas de desarrollo, gráficos 3D e IoT.
+- **Objetivo:** seguir aprendiendo y aportar en un equipo de desarrollo.
 
-<div align="center" style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
-  <img src="assets/visual-web.svg" alt="web" width="300" style="border-radius:14px;border:1px solid #2a2a2a" />
-  <img src="assets/visual-game.svg" alt="juego" width="300" style="border-radius:14px;border:1px solid #2a2a2a" />
-  <img src="assets/visual-code.svg" alt="código" width="300" style="border-radius:14px;border:1px solid #2a2a2a" />
+## Stack tecnológico
+
+| Área | Tecnologías |
+|:--|:--|
+| **Lenguajes** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) |
+| **Datos y ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Turso](https://img.shields.io/badge/Turso-4B32C3?style=flat-square&logo=turso&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| **Escritorio y móvil** | ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white) ![NW.js](https://img.shields.io/badge/NW.js-0E8A16?style=flat-square) |
+| **Videojuegos y 3D** | ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black) |
+| **IoT** | ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822E?style=flat-square&logo=platformio&logoColor=white) |
+| **Python y análisis** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| **Testing y CI/CD** | ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Despliegue** | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) |
+| **Herramientas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+
+## Estadísticas
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jn-rot&theme=github_dark" alt="Resumen del perfil de GitHub de Jn-rot" />
+
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jn-rot&theme=github_dark" alt="Estadísticas generales de GitHub" />
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jn-rot&theme=github_dark" alt="Lenguajes por repositorio" />
+
 </div>
 
+## Contacto
+
+Puedes escribirme a través de GitHub para propuestas, colaboraciones o cualquier consulta.
+
+- **GitHub:** [@Jn-rot](https://github.com/Jn-rot)
+- **Repositorios:** [github.com/Jn-rot?tab=repositories](https://github.com/Jn-rot?tab=repositories)
