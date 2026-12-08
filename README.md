@@ -1,20 +1,12 @@
 <p align="center">
-  <img src="assets/avatar.png" alt="Jannel" width="120" />
-</p>
-
-<h1 align="center">Jannel</h1>
-
-<p align="center">
-  Aprendiendo desarrollo de software.
+  <a href="https://jn-rot.github.io/Jn-rot/">
+    <img src="assets/tux-banner.gif" alt="Banner animado de Tux formado por caracteres" width="100%" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Jn-rot"><img src="https://img.shields.io/badge/GitHub-Jn--rot-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/Jn-rot?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-Ver%20proyectos-2f81f7?style=flat-square&logo=github&logoColor=white" alt="Repositorios" /></a>
-</p>
-
-<p align="center">
-  <a href="https://jn-rot.github.io/Jn-rot/">Abrir banner animado</a>
 </p>
 
 ---
@@ -27,7 +19,7 @@
 
 ## Sobre mí
 
-Me interesan las aplicaciones web, de escritorio e interactivas. Aprendo construyendo proyectos completos, desde la interfaz hasta la API y la base de datos.
+Me interesan las aplicaciones web, de escritorio e interactivas.
 
 - **Desarrollo web:** aplicaciones con TypeScript, React y Next.js; APIs y servicios con Node.js, NestJS, Express y Prisma.
 - **Datos:** modelado y consultas sobre PostgreSQL, SQLite y Turso.
