@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jn-rot · Tux</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000;
+      --fg: #f5f5f5;
+      --muted: #8a8a8a;
+      --line: #262626;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--bg);
+    }
+
+    body {
+      color: var(--fg);
+      font-family: "JetBrains Mono", "Fira Code", "Cascadia Code",
+        "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .tux-hero {
+      min-height: 100svh;
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 64px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(300px, 0.88fr);
+      align-items: center;
+      gap: clamp(28px, 5vw, 80px);
+    }
+
+    .tux-stage {
+      position: relative;
+      width: 100%;
+      max-width: 640px;
+      aspect-ratio: 1;
+      justify-self: center;
+    }
+
+    .tux-stage::before {
+      content: "";
+      position: absolute;
+      inset: 8%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.055), transparent 68%);
+      filter: blur(10px);
+      pointer-events: none;
+    }
+
+    .tux-stage canvas {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .tux-copy {
+      width: 100%;
+      max-width: 480px;
+      justify-self: start;
+    }
+
+    .prompt {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .prompt-mark {
+      color: #f5f5f5;
+      margin-right: 0.6em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.8rem, 6.4vw, 5.2rem);
+      font-weight: 600;
+      line-height: 0.94;
+      letter-spacing: -0.065em;
+    }
+
+    .cursor {
+      display: inline-block;
+      margin-left: 0.08em;
+      color: #fff;
+      animation: blink 1s steps(2, start) infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    .lead {
+      margin: 26px 0 0;
+      color: #dedede;
+      font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+      line-height: 1.45;
+      letter-spacing: -0.02em;
+    }
+
+    .detail {
+      max-width: 34ch;
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.75;
+    }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin: 34px 0 0;
+      padding: 20px 0 0;
+      border-top: 1px solid var(--line);
+      list-style: none;
+      color: #b9b9b9;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .github {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 30px;
+      color: var(--fg);
+      font-size: 0.88rem;
+      text-decoration: underline;
+      text-decoration-color: #4a4a4a;
+      text-underline-offset: 5px;
+      transition: text-decoration-color 180ms ease;
+    }
+
+    .github:hover {
+      text-decoration-color: var(--fg);
+    }
+
+    .tech-logo {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 34px;
+      padding-top: 26px;
+      border-top: 1px solid var(--line);
+    }
+
+    .tech-logo canvas {
+      flex: 0 0 auto;
+      width: 220px;
+      height: 220px;
+    }
+
+    .tech-logo span {
+      color: var(--muted);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 1050px) {
+      .tux-hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 8px;
+        padding-top: 32px;
+        padding-bottom: 48px;
+      }
+
+      .tux-stage {
+        max-width: 520px;
+      }
+
+      .tux-copy {
+        max-width: 520px;
+        justify-self: center;
+      }
+
+      .tech-logo canvas { width: 180px; height: 180px; }
+    }
+
+    @media (max-width: 520px) {
+      .tux-stage { max-width: 420px; }
+      h1 { font-size: clamp(2.6rem, 15vw, 4rem); }
+      .lead { margin-top: 20px; }
+      .tech-logo canvas { width: 150px; height: 150px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="tux-hero">
+    <div class="tux-stage">
+      <canvas id="tux-canvas" aria-label="Tux formado por caracteres que flota y se balancea"></canvas>
+    </div>
+
+    <div class="tux-copy">
+      <p class="prompt"><span class="prompt-mark">$</span>whoami</p>
+      <h1>Jn-rot<span class="cursor" aria-hidden="true">_</span></h1>
+      <p class="lead">Aprendiendo desarrollo de software.</p>
+
+      <ul class="stack" aria-label="Tecnologías">
+        <li>TypeScript</li>
+        <li>Node.js</li>
+        <li>3D</li>
+      </ul>
+
+      <a class="github" href="https://github.com/Jn-rot">
+        github.com/Jn-rot <span aria-hidden="true">↗</span>
+      </a>
+
+      <div class="tech-logo">
+        <canvas id="vscode-canvas" aria-label="Logo de VS Code formado por caracteres"></canvas>
+        <span>VS Code</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="tux-banner-data.js"></script>
+  <script src="vscode-logo-data.js"></script>
+  <script>
+    (() => {
+      const W = 640;
+      const H = 640;
+      const canvas = document.getElementById("tux-canvas");
+      const ctx = canvas.getContext("2d");
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const params = new URLSearchParams(location.search);
+      const still = params.has("still");
+      const live = params.has("live");
+
+      const drawH = H * 0.94;
+      const drawW = drawH * (600 / 711);
+      const ox = (W - drawW) / 2;
+      const oy = (H - drawH) / 2;
+      const cx = W / 2;
+      const cy = H / 2;
+      const font = Math.max(6, (drawH / 65) * 0.98);
+      const fontStack = '"JetBrains Mono", "Fira Code", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace';
+
+      const points = TUX_POINTS.map(([nx, ny, b, d, edge, c]) => {
+        const tx = ox + nx * drawW;
+        const ty = oy + ny * drawH;
+        const angle = Math.random() * Math.PI * 2;
+        const radius = W * 0.48 + Math.random() * W * 0.42;
+        return {
+          tx,
+          ty,
+          b,
+          d,
+          edge,
+          c,
+          x: still ? tx : W / 2 + Math.cos(angle) * radius,
+          y: still ? ty : H / 2 + Math.sin(angle) * radius * 0.62,
+          vx: 0,
+          vy: 0,
+          k: 0.035 + Math.random() * 0.03,
+          delay: 0.08 + ny * 0.75 + Math.random() * 0.55,
+          phase: Math.random() * Math.PI * 2,
+        };
+      });
+
+      const mouse = { x: W / 2, y: H / 2, active: false };
+      canvas.addEventListener("pointermove", (event) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = ((event.clientX - rect.left) / rect.width) * W;
+        mouse.y = ((event.clientY - rect.top) / rect.height) * H;
+        mouse.active = true;
+      });
+      canvas.addEventListener("pointerleave", () => {
+        mouse.active = false;
+      });
+
+      let lookX = 0;
+      let lookY = 0;
+      const start = performance.now() - (still ? 5000 : 0);
+
+      function frame(now) {
+        const t = (now - start) / 1000;
+        const motionT = still ? 0 : t;
+
+        const hopPhase = (motionT % 4.6) / 4.6;
+        const hop = hopPhase < 0.16 ? Math.sin((hopPhase / 0.16) * Math.PI) * 7 : 0;
+        const bobX = Math.sin(motionT * 0.5) * 9;
+        const bobY = Math.sin(motionT * 0.75) * 5 - hop;
+        const tilt = Math.sin(motionT * 0.33) * 0.022;
+        const breath = 1 + Math.sin(motionT * 0.85) * 0.01;
+        const targetLookX = mouse.active ? ((mouse.x / W) - 0.5) * 14 : 0;
+        const targetLookY = mouse.active ? ((mouse.y / H) - 0.5) * 8 : 0;
+        lookX += (targetLookX - lookX) * 0.04;
+        lookY += (targetLookY - lookY) * 0.04;
+
+        const cos = Math.cos(tilt);
+        const sin = Math.sin(tilt);
+
+        ctx.clearRect(0, 0, W, H);
+        ctx.font = `600 ${font}px ${fontStack}`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+
+        for (const p of points) {
+          const dx = p.tx - cx;
+          const dy = p.ty - cy;
+          const wobble = Math.sin(motionT * 1.4 + p.ty * 0.025 + p.phase) * 0.7;
+          const tx = cx + (dx * cos - dy * sin) * breath + bobX + lookX + wobble;
+          const ty = cy + (dx * sin + dy * cos) * breath + bobY + lookY + wobble * 0.6;
+
+          const ax = (tx - p.x) * p.k;
+          const ay = (ty - p.y) * p.k;
+
+          p.vx = (p.vx + ax) * 0.86;
+          p.vy = (p.vy + ay) * 0.86;
+          p.x += p.vx;
+          p.y += p.vy;
+
+          const fade = Math.max(0, Math.min(1, (t - p.delay) / 0.7));
+          const twinkle = 0.86 + 0.14 * Math.sin(t * 2.1 + p.phase);
+          const base = 0.22 + 0.78 * Math.pow(p.b, 1.8);
+          const alpha = Math.min(1, (p.edge ? Math.max(base, 0.68) : base) * fade * twinkle);
+
+          if (alpha <= 0.012) continue;
+          ctx.fillStyle = `rgba(255,255,255,${alpha.toFixed(3)})`;
+          ctx.fillText(p.c, p.x, p.y);
+        }
+
+        requestAnimationFrame(frame);
+      }
+
+      requestAnimationFrame(frame);
+
+      if (live) {
+        let htmlStamp = "";
+        let dataStamp = "";
+        setInterval(async () => {
+          try {
+            const [html, data] = await Promise.all([
+              fetch("tux-banner.html", { method: "HEAD", cache: "no-store" }),
+              fetch("tux-banner-data.js", { method: "HEAD", cache: "no-store" }),
+            ]);
+            const nextHtml = html.headers.get("last-modified") || "";
+            const nextData = data.headers.get("last-modified") || "";
+            if ((htmlStamp && nextHtml !== htmlStamp) || (dataStamp && nextData !== dataStamp)) {
+              location.reload();
+            }
+            htmlStamp = nextHtml;
+            dataStamp = nextData;
+          } catch (error) {
+            // file:// or server unavailable: keep the animation running
+          }
+        }, 1400);
+      }
+    })();
+  </script>
+
+  <script>
+    (() => {
+      const W = 220;
+      const H = 220;
+      const canvas = document.getElementById("vscode-canvas");
+      const ctx = canvas.getContext("2d");
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = W * dpr;
+      canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const still = new URLSearchParams(location.search).has("still");
+      const drawH = H * 0.90;
+      const drawW = drawH;
+      const ox = (W - drawW) / 2;
+      const oy = (H - drawH) / 2;
+      const cx = W / 2;
+      const cy = H / 2;
+      const font = Math.max(5, (drawH / 28) * 0.98);
+      const fontStack = '"JetBrains Mono", "Fira Code", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace';
+
+      const points = VSCODE_POINTS.map(([nx, ny, b, edge, c]) => ({
+        tx: ox + nx * drawW,
+        ty: oy + ny * drawH,
+        b,
+        edge,
+        c,
+      }));
+
+      const start = performance.now() - (still ? 5000 : 0);
+
+      function frame(now) {
+        const t = (now - start) / 1000;
+        const motionT = still ? 0 : t;
+        const bobX = Math.sin(motionT * 0.55) * 3;
+        const bobY = Math.cos(motionT * 0.8) * 3;
+        const tilt = Math.sin(motionT * 0.4) * 0.012;
+        const breath = 1 + Math.sin(motionT * 0.9) * 0.008;
+        const cos = Math.cos(tilt);
+        const sin = Math.sin(tilt);
+
+        ctx.clearRect(0, 0, W, H);
+        ctx.font = `600 ${font}px ${fontStack}`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+
+        for (const p of points) {
+          const dx = p.tx - cx;
+          const dy = p.ty - cy;
+          const tx = cx + (dx * cos - dy * sin) * breath + bobX;
+          const ty = cy + (dx * sin + dy * cos) * breath + bobY;
+          const fade = Math.max(0, Math.min(1, (t - 0.15) / 1.1));
+          const twinkle = 0.88 + 0.12 * Math.sin(t * 2 + p.tx * 0.04);
+          const base = 0.38 + 0.62 * Math.pow(p.b, 1.2);
+          const alpha = Math.min(1, (p.edge ? Math.max(base, 0.82) : base) * fade * twinkle);
+
+          if (alpha <= 0.012) continue;
+          ctx.fillStyle = `rgba(255,255,255,${alpha.toFixed(3)})`;
+          ctx.fillText(p.c, tx, ty);
+        }
+
+        requestAnimationFrame(frame);
+      }
+
+      requestAnimationFrame(frame);
+    })();
+  </script>
+</body>
+</html>
