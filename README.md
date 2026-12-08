@@ -5,13 +5,16 @@
 <h1 align="center">Jannel</h1>
 
 <p align="center">
-  Aprendiendo desarrollo de software.<br>
-  Construyo proyectos pequeños para entender cómo funcionan las cosas.
+  Aprendiendo desarrollo de software.
 </p>
 
 <p align="center">
   <a href="https://github.com/Jn-rot"><img src="https://img.shields.io/badge/GitHub-Jn--rot-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/Jn-rot?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-Ver%20proyectos-2f81f7?style=flat-square&logo=github&logoColor=white" alt="Repositorios" /></a>
+</p>
+
+<p align="center">
+  <a href="https://jn-rot.github.io/Jn-rot/">Abrir banner animado</a>
 </p>
 
 ---
